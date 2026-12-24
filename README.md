@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm RonaldNutmeg 🐛
 
-<!--
-**RonaldNutmeg/RonaldNutmeg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer who enjoys bug bounties
 
-Here are some ideas to get you started:
+**Languages:** Native Dutch, fluent Portuguese
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Rust, Go & PostgreSQL, Zig, SQL & PostgreSQL, Julia, Rust & WebAssembly, Bash
+
+**Currently:** Exploring testing; Building a tool that scratches my own itch.
+
+**Quick intro:** DevOps engineer · TypeScript & Node.js.
+
+Have a good one!
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
